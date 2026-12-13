@@ -8,7 +8,7 @@
 <html>
 
 <body>
-	<a href="index.html"><- Home</a>
+	<a href="index.html">< Home</a>
 	<h1>This website</h1>
 	<p>Is HTML. I considered Hugo or SvelteKit static site generation. Looking at a Hugo theme and the npm hell of Svelte I decided to just rawdog this. Generating a quick theme for them goes against the idea of this project which is to learn about things as much as possible.</p>
 
@@ -19,13 +19,28 @@
 	<input type="checkbox" id="task1" name="task1">
 	<label for="task1">Set up Google account for GCP</label><br>
 	<input type="checkbox" id="task2" name="task2">
-	<label for="task2">Deploy this site to GCP with Terraform</label><br>
+	<label for="task2">Push the static content of this site to GCP storage and provision the other needed resources with Terraform</label><br>
 	<input type="checkbox" id="task3" name="task3">
 	<label for="task3">Set up a load balancer for serving the site</label><br>
 	<input type="checkbox" id="task4" name="task4">
 	<label for="task4">Set up a domain for this website</label><br>
+	<input type="checkbox" id="task5" name="task5">
+	<label for="task5">Deploy the changes to the contents of this site on every push</label><br>
+	<input type="checkbox" id="task6" name="task6">
+	<label for="task6">Get <a href="https://github.com/edthu/dots">dotfiles</a> back up to date to a point where I can run Stow once on a new computer to get them working</label><br>
 
+	<h1>SRE Book</h1>
+	<p>I have had interest in the <a href="https://cloud.google.com/blog/products/devops-sre/sre-book-second-edition">Site Reliability Engineering book</a>. Site Reliability Engineering could be a path to work towards. My experience with production systems is an internship and self hosting things on a ROCK 5B on top of my computer. I have enjoyed the work of fiddling with configs and finding things to deploy while learning about Linux and networking on the way. I have a lot of improvement in this area, a lot of my management is very ad hoc and not reproducible. I really want to get a better at managing it. This will include moving to an infrastructure as code tool or maybe for single server some configuration management.</p>
 
+	<p>To put anything from the book into practise requires a prod. I should use my home server as the initial prod and try to apply the methods from the book into it. Let's see how it goes. My initial idea for the winter was to get some services onto a public cloud and manage that, but it makes a lot more sense to start with something that I already have and use.</p>
+
+	<p>The writers included a reader profile for aspiring SREs that I will follow. I read the introductions to each of the parts in the second edition and I will go back to read the <a href="https://sre.google/sre-book/table-of-contents/">first edition</a> next. Quite a bit of the book is concerned with creating the culture where the learnings from the past can be applied. In a one man team this is not really something I can practise. The more relevant parts are going to be the ways you deal with issues and apply engineering practises to improve reliability of your systems. My server has certainly experienced issues that I only partially fixed. Many of them could be fixed with some effort from me but I have just not gotten to it. Now seems like a pretty good time to do it.</p>
+
+	<br>
+	<br>
+	<br>
+	<br>
+	<i>Seeing this page in a browser felt oddly good. It is just black text on a white background?</i>
 </body>
 
 </html>
